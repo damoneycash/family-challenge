@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152b25">
+  <title>Course de limaces | JANUARY CHALLENGE</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23152b25'/><path d='M16 7v18M7 16h18M9.6 9.6l12.8 12.8M22.4 9.6L9.6 22.4' stroke='%23c5e5af' stroke-width='2.5' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <strong>JANUARY CHALLENGE</strong>
+      </a>
+      <nav class="topnav" aria-label="Pages du site">
+        <a class="roster-link" href="index.html#goals">Objectifs</a>
+        <a class="roster-link" href="race.html" aria-current="page">Course de limaces</a>
+        <a class="roster-link" href="rules.html">Règles</a>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-labelledby="race-title">
+        <div class="page-title">
+          <h1 id="race-title">La grande course de limaces</h1>
+          <p>Chaque kilomètre, chaque minute et chaque victoire à la pétanque pousse ta limace vers le chou. Ta position est la moyenne de tous tes objectifs : un petit objectif terminé compte autant qu’un gros.</p>
+        </div>
+        <div class="garden" id="garden"></div>
+        <div class="race-bar">
+          <button type="button" class="button" id="replay" disabled>Revoir la course</button>
+          <p id="race-note" role="status"></p>
+        </div>
+        <div id="progress-state" class="progress-state" hidden>
+          <p role="status"></p><button type="button" class="retry-button" hidden>Réessayer</button>
+        </div>
+        <noscript><p class="progress-state">Active JavaScript pour enregistrer tes activités.</p></noscript>
+        <ol class="standings" id="standings" aria-label="Classement"></ol>
+      </section>
+
+      <section class="closer" id="closer" aria-labelledby="closer-title">
+        <h2 id="closer-title">Limace par limace</h2>
+        <label class="picker">Qui veux-tu espionner ? <select id="who"></select></label>
+        <div class="profile" id="profile" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer><strong>JANUARY CHALLENGE</strong><a class="roster-link" href="#top">Haut de page <span aria-hidden="true">↑</span></a></footer>
+    <a class="admin-link" href="admin.html">admin</a>
+  </div>
+  <script type="module" src="race.js"></script>
+</body>
+</html>

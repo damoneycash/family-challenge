@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152b25">
+  <title>JANUARY CHALLENGE</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23152b25'/><path d='M16 7v18M7 16h18M9.6 9.6l12.8 12.8M22.4 9.6L9.6 22.4' stroke='%23c5e5af' stroke-width='2.5' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <strong>JANUARY CHALLENGE</strong>
+      </a>
+      <nav class="topnav" aria-label="Pages du site">
+        <a class="roster-link" href="#goals">Objectifs <span aria-hidden="true">↓</span></a>
+        <a class="roster-link" href="race.html">Course de limaces</a>
+        <a class="roster-link" href="rules.html">Règles</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="welcome" aria-labelledby="challenge-title">
+        <div>
+          <p class="eyebrow">01 / LE DÉFI DU MOIS</p>
+          <h1 id="challenge-title">JANUARY <span>CHALLENGE</span></h1>
+          <p>Un mois. Sept personnes. Une ligne d’arrivée différente pour chacun.</p>
+        </div>
+        <div class="month-mark" aria-hidden="true"><span>01</span><small>01 – 31 JANV.</small></div>
+      </section>
+
+      <section id="goals" class="goals" aria-labelledby="goals-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">LES PARTICIPANTS</p><h2 id="goals-title">Objectifs de chacun</h2></div>
+          <p>Trouve ton prénom, choisis une activité et indique ce que tu as fait. Chaque ajout compte pour cet objectif.</p>
+        </div>
+        <nav class="member-nav" aria-label="Aller aux objectifs d’un participant"></nav>
+        <div id="progress-state" class="progress-state" hidden>
+          <p role="status"></p><button type="button" class="retry-button" hidden>Réessayer</button>
+        </div>
+        <noscript><p class="progress-state">Active JavaScript pour enregistrer tes activités.</p></noscript>
+
+        <div class="goal-grid"></div>
+      </section>
+    </main>
+
+    <footer><strong>JANUARY CHALLENGE</strong><a class="roster-link" href="#top">Haut de page <span aria-hidden="true">↑</span></a></footer>
+    <a class="admin-link" href="admin.html">admin</a>
+  </div>
+  <template id="progress-form">
+    <form class="progress-form">
+      <fieldset disabled>
+        <legend>Ajouter une activité</legend>
+        <div class="progress-fields">
+          <label>Activité<select name="activity" required></select></label>
+          <label>Quantité <span class="entry-unit"></span><input name="amount" type="number" placeholder="0" required></label>
+          <button type="submit">Ajouter</button>
+        </div>
+      </fieldset>
+      <p class="entry-status" role="status"></p>
+    </form>
+  </template>
+  <script type="module" src="progress.js"></script>
+</body>
+</html>

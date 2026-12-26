@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152b25">
+  <title>Admin | JANUARY CHALLENGE</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23152b25'/><path d='M16 7v18M7 16h18M9.6 9.6l12.8 12.8M22.4 9.6L9.6 22.4' stroke='%23c5e5af' stroke-width='2.5' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <strong>JANUARY CHALLENGE</strong>
+      </a>
+      <nav class="topnav" aria-label="Pages du site">
+        <a class="roster-link" href="index.html#goals">Objectifs</a>
+        <a class="roster-link" href="race.html">Course de limaces</a>
+        <a class="roster-link" href="rules.html">Règles</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="page-title">
+        <h1>Le coin de l’arbitre</h1>
+        <p id="admin-intro">Connecte-toi pour retirer les activités qui sentent la triche.</p>
+      </div>
+      <form class="login" id="login">
+        <label>Pseudo<input name="user" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+        <label>Mot de passe<input name="password" type="password" autocomplete="current-password" required></label>
+        <p class="error" role="alert" hidden></p>
+        <button class="button">Se connecter</button>
+      </form>
+      <section id="desk" hidden>
+        <div class="admin-bar">
+          <label>Afficher<select id="filter"></select></label>
+          <button type="button" class="link-button" id="logout">Se déconnecter</button>
+        </div>
+        <p id="desk-status" role="status"></p>
+        <ul class="entries" id="entries"></ul>
+      </section>
+    </main>
+
+    <footer><strong>JANUARY CHALLENGE</strong><a class="roster-link" href="#top">Haut de page <span aria-hidden="true">↑</span></a></footer>
+    <a class="admin-link" href="admin.html">admin</a>
+  </div>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
