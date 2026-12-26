@@ -2,7 +2,7 @@
 // Used by every page AND by the server, so a change here applies everywhere.
 const g = (key, label, target, unit) => ({ key, label, target, unit });
 
-export const START_DAY = '2026-12-26';
+export const START_DAY = '2026-12-25';
 export const END_DAY = '2027-01-31';
 export const TIME_ZONE = 'Europe/Paris';
 
